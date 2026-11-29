@@ -1,6 +1,6 @@
 # Сводный отчёт сканирования
 
-Дата сборки отчёта: 2026-11-28 11:24 UTC
+Дата сборки отчёта: 2026-11-29 11:34 UTC
 
 ## alpine (ghcr.io/shturval-tech/community-marketplace/alpine:latest)
 
@@ -1075,7 +1075,6 @@
 | stdlib | CVE-2026-39826 | BDU:2026-07956 | MEDIUM | MEDIUM | 1.25.10, 1.26.3 |
 | stdlib | CVE-2026-42505 | BDU:2026-15912 | MEDIUM | MEDIUM | 1.25.12, 1.26.5, 1.27.0-rc.2 |
 | stdlib | CVE-2026-42507 | BDU:2026-09277 | MEDIUM | MEDIUM | 1.25.11, 1.26.4 |
-| github.com/moby/sys/user | CVE-2026-61801 | — | MEDIUM | UNKNOWN | 0.4.1 |
 | libgnutls30t64 | CVE-2026-67693 | — | MEDIUM | UNKNOWN | — |
 | libgssapi-krb5-2 | CVE-2026-71199 | — | MEDIUM | UNKNOWN | — |
 | libk5crypto3 | CVE-2026-71199 | — | MEDIUM | UNKNOWN | — |
@@ -3901,4 +3900,4 @@
 
 | Образ | Исход | CI job |
 | --- | --- | --- |
-| n8n | failure | [job](https://github.com/shturval-tech/community-marketplace/actions/runs/46139246313) |
+| n8n | failure | [job](https://github.com/shturval-tech/community-marketplace/actions/runs/46257250211) |
