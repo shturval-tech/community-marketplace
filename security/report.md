@@ -1,6 +1,6 @@
 # Сводный отчёт сканирования
 
-Дата сборки отчёта: 2026-12-01 20:32 UTC
+Дата сборки отчёта: 2026-12-03 01:42 UTC
 
 ## alpine (ghcr.io/shturval-tech/community-marketplace/alpine:latest)
 
@@ -3966,4 +3966,4 @@
 
 | Образ | Исход | CI job |
 | --- | --- | --- |
-| n8n | failure | [job](https://github.com/shturval-tech/community-marketplace/actions/runs/46736856023) |
+| n8n | failure | [job](https://github.com/shturval-tech/community-marketplace/actions/runs/47012456095) |
