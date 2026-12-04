@@ -1,6 +1,6 @@
 # Сводный отчёт сканирования
 
-Дата сборки отчёта: 2026-12-03 01:42 UTC
+Дата сборки отчёта: 2026-12-04 03:58 UTC
 
 ## alpine (ghcr.io/shturval-tech/community-marketplace/alpine:latest)
 
@@ -950,11 +950,8 @@
 | libdbi-perl | CVE-2026-14739 | BDU:2026-15260 | MEDIUM | CRITICAL | — |
 | libdbi-perl | CVE-2026-14740 | BDU:2026-15261 | MEDIUM | CRITICAL | — |
 | libdbi-perl | CVE-2026-15043 | BDU:2026-15262 | MEDIUM | CRITICAL | — |
-| rsync | CVE-2026-53790 | BDU:2026-14820 | MEDIUM | CRITICAL | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53791 | BDU:2026-14821 | MEDIUM | CRITICAL | 3.2.8-0ubuntu0.24.04.1 |
 | stdlib | CVE-2026-56857 | BDU:2026-18197 | LOW | CRITICAL | 1.26.9, 1.27.2 |
 | libdbi-perl | CVE-2026-60082 | BDU:2026-15381 | MEDIUM | CRITICAL | — |
-| rsync | CVE-2026-70452 | BDU:2026-14830 | MEDIUM | CRITICAL | 3.2.8-0ubuntu0.24.04.1 |
 | stdlib | CVE-2026-78663 | BDU:2026-18193 | MEDIUM | CRITICAL | 1.26.9, 1.27.2 |
 | libgnutls30t64 | CVE-2026-95210 | BDU:2026-16177 | MEDIUM | CRITICAL | — |
 | stdlib | CVE-2025-47912 | BDU:2025-14527 | MEDIUM | HIGH | 1.24.8, 1.25.2 |
@@ -981,9 +978,6 @@
 | stdlib | CVE-2026-39836 | BDU:2026-07949 | HIGH | HIGH | 1.25.10, 1.26.3 |
 | stdlib | CVE-2026-42499 | BDU:2026-07955 | HIGH | HIGH | 1.25.10, 1.26.3 |
 | stdlib | CVE-2026-42504 | BDU:2026-09276 | HIGH | HIGH | 1.25.11, 1.26.4 |
-| rsync | CVE-2026-53783 | BDU:2026-14819 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53802 | BDU:2026-14822 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53803 | BDU:2026-14823 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
 | stdlib | CVE-2026-56853 | — | HIGH | UNKNOWN | 1.25.13, 1.26.6, 1.27.0-rc.3 |
 | stdlib | CVE-2026-56858 | — | HIGH | UNKNOWN | 1.25.13, 1.26.6, 1.27.0-rc.3 |
 | stdlib | CVE-2026-56859 | — | HIGH | UNKNOWN | 1.25.13, 1.26.6, 1.27.0-rc.3 |
@@ -991,13 +985,6 @@
 | stdlib | CVE-2026-56862 | — | HIGH | UNKNOWN | 1.25.13, 1.26.6, 1.27.0-rc.3 |
 | stdlib | CVE-2026-56866 | BDU:2026-18196 | MEDIUM | HIGH | 1.26.9, 1.27.2 |
 | libdbi-perl | CVE-2026-60081 | BDU:2026-15380 | MEDIUM | HIGH | — |
-| rsync | CVE-2026-70453 | BDU:2026-14726 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70455 | BDU:2026-14725 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70456 | BDU:2026-14724 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70458 | BDU:2026-14723 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70461 | BDU:2026-14722 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70463 | BDU:2026-13148 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70464 | BDU:2026-14714 | MEDIUM | HIGH | 3.2.8-0ubuntu0.24.04.1 |
 | bsdutils | CVE-2026-76642 | BDU:2026-14159 | MEDIUM | HIGH | — |
 | libblkid1 | CVE-2026-76642 | BDU:2026-14159 | MEDIUM | HIGH | — |
 | libmount1 | CVE-2026-76642 | BDU:2026-14159 | MEDIUM | HIGH | — |
@@ -1033,11 +1020,8 @@
 | libsqlite3-0 | CVE-2026-119378 | — | MEDIUM | UNKNOWN | — |
 | libsqlite3-0 | CVE-2026-119379 | — | MEDIUM | UNKNOWN | — |
 | libsqlite3-0 | CVE-2026-119591 | — | MEDIUM | UNKNOWN | — |
-| rsync | CVE-2026-119741 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
 | libsystemd0 | CVE-2026-121876 | — | MEDIUM | UNKNOWN | — |
 | libudev1 | CVE-2026-121876 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-18374 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
-| libc6 | CVE-2026-18374 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
 | tar | CVE-2026-18477 | BDU:2026-18068 | MEDIUM | MEDIUM | — |
 | tar | CVE-2026-18508 | — | MEDIUM | UNKNOWN | — |
 | libpopt0 | CVE-2026-18739 | — | MEDIUM | UNKNOWN | — |
@@ -1050,48 +1034,18 @@
 | stdlib | CVE-2026-39826 | BDU:2026-07956 | MEDIUM | MEDIUM | 1.25.10, 1.26.3 |
 | stdlib | CVE-2026-42505 | BDU:2026-15912 | MEDIUM | MEDIUM | 1.25.12, 1.26.5, 1.27.0-rc.2 |
 | stdlib | CVE-2026-42507 | BDU:2026-09277 | MEDIUM | MEDIUM | 1.25.11, 1.26.4 |
-| rsync | CVE-2026-53784 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53785 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53786 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53788 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53789 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53792 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53793 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53794 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53795 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53796 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53797 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53798 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53799 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53800 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-53801 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
 | libgnutls30t64 | CVE-2026-67693 | — | MEDIUM | UNKNOWN | — |
-| rsync | CVE-2026-70454 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70457 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70459 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70460 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| rsync | CVE-2026-70462 | — | MEDIUM | UNKNOWN | 3.2.8-0ubuntu0.24.04.1 |
-| libc-bin | CVE-2026-84243 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
-| libc6 | CVE-2026-84243 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
 | libtirpc-common | CVE-2026-85231 | — | MEDIUM | UNKNOWN | — |
 | libtirpc3t64 | CVE-2026-85231 | — | MEDIUM | UNKNOWN | — |
 | libtirpc-common | CVE-2026-85977 | — | MEDIUM | UNKNOWN | — |
 | libtirpc3t64 | CVE-2026-85977 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-8674 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
-| libc6 | CVE-2026-8674 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
-| libc-bin | CVE-2026-86805 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
-| libc6 | CVE-2026-86805 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
 | libgnutls30t64 | CVE-2026-88647 | — | MEDIUM | UNKNOWN | — |
 | libgnutls30t64 | CVE-2026-88648 | — | MEDIUM | UNKNOWN | — |
 | libdbi-perl | CVE-2026-88815 | — | MEDIUM | UNKNOWN | — |
 | stdlib | CVE-2026-94448 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | libgnutls30t64 | CVE-2026-95184 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-95818 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
-| libc6 | CVE-2026-95818 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
 | stdlib | CVE-2026-97030 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
-| libc-bin | CVE-2026-97399 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
-| libc6 | CVE-2026-97399 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.12 |
 | login | CVE-2024-56433 | — | LOW | UNKNOWN | — |
 | passwd | CVE-2024-56433 | — | LOW | UNKNOWN | — |
 | libbpf1 | CVE-2025-29481 | — | LOW | UNKNOWN | — |
@@ -1523,19 +1477,14 @@
 | libxml2 | CVE-2026-86140 | — | HIGH | UNKNOWN | 2.13.9-r4 |
 | libxml2 | CVE-2026-86142 | — | HIGH | UNKNOWN | 2.13.9-r4 |
 | libxml2 | CVE-2026-86143 | — | HIGH | UNKNOWN | 2.13.9-r4 |
-| libxml2 | CVE-2026-86144 | — | HIGH | UNKNOWN | 2.13.9-r3 |
 | libxml2 | CVE-2026-0990 | BDU:2026-03631 | MEDIUM | MEDIUM | 2.13.9-r4 |
 | github.com/go-jose/go-jose/v3 | CVE-2026-116585 | — | MEDIUM | UNKNOWN | — |
 | github.com/go-jose/go-jose/v3 | CVE-2026-116586 | — | MEDIUM | UNKNOWN | — |
-| libexpat | CVE-2026-124317 | — | MEDIUM | UNKNOWN | 2.11.0-r0 |
 | go.opentelemetry.io/otel/sdk | CVE-2026-128085 | — | MEDIUM | UNKNOWN | 1.47.0 |
 | go.opentelemetry.io/otel/sdk/log | CVE-2026-128085 | — | MEDIUM | UNKNOWN | 1.47.0 |
 | go.opentelemetry.io/otel/trace | CVE-2026-128085 | — | MEDIUM | UNKNOWN | 1.47.0 |
-| libexpat | CVE-2026-128241 | — | MEDIUM | UNKNOWN | 2.11.0-r0 |
-| libexpat | CVE-2026-134703 | — | MEDIUM | UNKNOWN | 2.11.0-r0 |
 | libxml2 | CVE-2026-1757 | — | MEDIUM | UNKNOWN | 2.13.9-r5 |
 | libxml2 | CVE-2026-86137 | — | MEDIUM | UNKNOWN | 2.13.9-r4 |
-| stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
 | libxml2 | CVE-2026-0989 | BDU:2026-03633 | LOW | LOW | 2.13.9-r5 |
 | libxml2 | CVE-2026-0992 | BDU:2026-03632 | LOW | LOW | 2.13.9-r4 |
@@ -1547,8 +1496,6 @@
 | twig/twig | CVE-2026-133767 | — | UNKNOWN | UNKNOWN | 2.0.0, 3.0.0, 3.31.1 |
 | twig/twig | CVE-2026-133768 | — | UNKNOWN | UNKNOWN | 3.31.1, 2.0.0, 3.0.0 |
 | twig/twig | CVE-2026-133770 | — | UNKNOWN | UNKNOWN | 3.31.1, 2.0.0, 3.0.0 |
-| twig/twig | CVE-2026-133771 | — | UNKNOWN | UNKNOWN | 3.31.0, 2.0.0, 3.0.0 |
-| twig/twig | CVE-2026-133772 | — | UNKNOWN | UNKNOWN | 3.31.0 |
 
 ## postgres (ghcr.io/shturval-tech/community-marketplace/postgres:latest)
 
@@ -3966,4 +3913,4 @@
 
 | Образ | Исход | CI job |
 | --- | --- | --- |
-| n8n | failure | [job](https://github.com/shturval-tech/community-marketplace/actions/runs/47012456095) |
+| n8n | failure | [job](https://github.com/shturval-tech/community-marketplace/actions/runs/47262319341) |
