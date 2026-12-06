@@ -1,6 +1,6 @@
 # Сводный отчёт сканирования
 
-Дата сборки отчёта: 2026-12-05 11:34 UTC
+Дата сборки отчёта: 2026-12-06 11:32 UTC
 
 ## alpine (ghcr.io/shturval-tech/community-marketplace/alpine:latest)
 
@@ -828,105 +828,6 @@
 | stdlib | CVE-2026-111943 | — | MEDIUM | UNKNOWN | 1.26.10, 1.27.3 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
-
-## keycloak (ghcr.io/shturval-tech/community-marketplace/keycloak:latest)
-
-Снимок БДУ: **2026-11-07**
-
-| Пакет | CVE | BDU | Trivy | ФСТЭК | Fixed |
-| --- | --- | --- | --- | --- | --- |
-| java-21-openjdk-headless | CVE-2026-114938 | — | CRITICAL | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| pcre2 | CVE-2022-41409 | BDU:2023-05302 | LOW | HIGH | — |
-| pcre2-syntax | CVE-2022-41409 | BDU:2023-05302 | LOW | HIGH | — |
-| ncurses-base | CVE-2023-50495 | BDU:2024-07256 | LOW | HIGH | — |
-| ncurses-libs | CVE-2023-50495 | BDU:2024-07256 | LOW | HIGH | — |
-| nspr | CVE-2024-7531 | BDU:2024-06469 | LOW | HIGH | — |
-| nss | CVE-2024-7531 | BDU:2024-06469 | LOW | HIGH | — |
-| nss-softokn | CVE-2024-7531 | BDU:2024-06469 | LOW | HIGH | — |
-| nss-softokn-freebl | CVE-2024-7531 | BDU:2024-06469 | LOW | HIGH | — |
-| nss-sysinit | CVE-2024-7531 | BDU:2024-06469 | LOW | HIGH | — |
-| nss-util | CVE-2024-7531 | BDU:2024-06469 | LOW | HIGH | — |
-| com.google.guava:guava | CVE-2026-102554 | — | HIGH | UNKNOWN | 33.7.2 |
-| java-21-openjdk-headless | CVE-2026-114939 | — | HIGH | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| java-21-openjdk-headless | CVE-2026-114940 | — | HIGH | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| java-21-openjdk-headless | CVE-2026-114941 | — | HIGH | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| java-21-openjdk-headless | CVE-2026-114942 | — | HIGH | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| sqlite-libs | CVE-2026-119373 | — | HIGH | UNKNOWN | 3.34.1-12.el9_9 |
-| sqlite-libs | CVE-2026-119379 | — | HIGH | UNKNOWN | 3.34.1-12.el9_9 |
-| sqlite-libs | CVE-2026-119586 | — | HIGH | UNKNOWN | 3.34.1-12.el9_9 |
-| java-21-openjdk-headless | CVE-2026-91403 | — | HIGH | UNKNOWN | — |
-| libgcc | CVE-2022-27943 | BDU:2025-12274 | LOW | MEDIUM | — |
-| java-21-openjdk-headless | CVE-2025-28164 | BDU:2026-05684 | MEDIUM | MEDIUM | — |
-| java-21-openjdk-headless | CVE-2025-64505 | BDU:2026-02923 | MEDIUM | MEDIUM | — |
-| java-21-openjdk-headless | CVE-2025-64506 | BDU:2026-02924 | MEDIUM | MEDIUM | — |
-| libgcc | CVE-2026-102010 | — | MEDIUM | UNKNOWN | 11.5.0-16.el9_9 |
-| libgcc | CVE-2026-114690 | — | MEDIUM | UNKNOWN | 11.5.0-17.el9_9 |
-| libgcc | CVE-2026-114691 | — | MEDIUM | UNKNOWN | 11.5.0-17.el9_9 |
-| java-21-openjdk-headless | CVE-2026-114943 | — | MEDIUM | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| java-21-openjdk-headless | CVE-2026-114944 | — | MEDIUM | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| java-21-openjdk-headless | CVE-2026-114945 | — | MEDIUM | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| java-21-openjdk-headless | CVE-2026-114946 | — | MEDIUM | UNKNOWN | 1:21.0.13.1.2-1.2.el9 |
-| glibc | CVE-2026-115819 | — | MEDIUM | UNKNOWN | — |
-| glibc-common | CVE-2026-115819 | — | MEDIUM | UNKNOWN | — |
-| glibc-langpack-en | CVE-2026-115819 | — | MEDIUM | UNKNOWN | — |
-| org.mariadb.jdbc:mariadb-java-client | CVE-2026-119210 | — | MEDIUM | UNKNOWN | 3.3.7, 3.4.5, 3.5.11 |
-| org.mariadb.jdbc:mariadb-java-client | CVE-2026-119276 | — | MEDIUM | UNKNOWN | 3.3.7, 3.4.5, 3.5.11 |
-| org.mariadb.jdbc:mariadb-java-client | CVE-2026-119281 | — | MEDIUM | UNKNOWN | 3.3.7, 3.4.5, 3.5.11 |
-| sqlite-libs | CVE-2026-119371 | — | MEDIUM | UNKNOWN | 3.34.1-12.el9_9 |
-| sqlite-libs | CVE-2026-119372 | — | MEDIUM | UNKNOWN | 3.34.1-12.el9_9 |
-| sqlite-libs | CVE-2026-119375 | — | MEDIUM | UNKNOWN | 3.34.1-12.el9_9 |
-| sqlite-libs | CVE-2026-119376 | — | MEDIUM | UNKNOWN | 3.34.1-12.el9_9 |
-| sqlite-libs | CVE-2026-119378 | — | MEDIUM | UNKNOWN | 3.34.1-12.el9_9 |
-| sqlite-libs | CVE-2026-119591 | — | MEDIUM | UNKNOWN | 3.34.1-12.el9_9 |
-| glibc | CVE-2026-121757 | — | MEDIUM | UNKNOWN | — |
-| glibc-common | CVE-2026-121757 | — | MEDIUM | UNKNOWN | — |
-| glibc-langpack-en | CVE-2026-121757 | — | MEDIUM | UNKNOWN | — |
-| libgcc | CVE-2026-125709 | — | MEDIUM | UNKNOWN | — |
-| java-21-openjdk-headless | CVE-2026-22693 | BDU:2026-06703 | MEDIUM | MEDIUM | — |
-| java-21-openjdk-headless | CVE-2026-34757 | BDU:2026-06672 | MEDIUM | MEDIUM | — |
-| java-21-openjdk-headless | CVE-2026-40930 | — | MEDIUM | UNKNOWN | — |
-| java-21-openjdk-headless | CVE-2026-46675 | — | MEDIUM | UNKNOWN | — |
-| java-21-openjdk-headless | CVE-2026-49919 | — | MEDIUM | UNKNOWN | — |
-| sqlite-libs | CVE-2026-50812 | — | MEDIUM | UNKNOWN | — |
-| coreutils-single | CVE-2026-56391 | — | MEDIUM | UNKNOWN | — |
-| sed | CVE-2026-5958 | — | MEDIUM | UNKNOWN | — |
-| glibc | CVE-2026-84243 | — | MEDIUM | UNKNOWN | — |
-| glibc-common | CVE-2026-84243 | — | MEDIUM | UNKNOWN | — |
-| glibc-langpack-en | CVE-2026-84243 | — | MEDIUM | UNKNOWN | — |
-| glibc | CVE-2026-8674 | — | MEDIUM | UNKNOWN | 2.34-284.el9_8.4 |
-| glibc-common | CVE-2026-8674 | — | MEDIUM | UNKNOWN | 2.34-284.el9_8.4 |
-| glibc-langpack-en | CVE-2026-8674 | — | MEDIUM | UNKNOWN | 2.34-284.el9_8.4 |
-| glibc | CVE-2026-86805 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| glibc-common | CVE-2026-86805 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| glibc-langpack-en | CVE-2026-86805 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| glibc | CVE-2026-89092 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| glibc-common | CVE-2026-89092 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| glibc-langpack-en | CVE-2026-89092 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| java-21-openjdk-headless | CVE-2026-91382 | — | MEDIUM | UNKNOWN | — |
-| java-21-openjdk-headless | CVE-2026-95512 | — | MEDIUM | UNKNOWN | — |
-| libgcc | CVE-2026-95619 | — | MEDIUM | UNKNOWN | 11.5.0-16.el9_9 |
-| glibc | CVE-2026-95818 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| glibc-common | CVE-2026-95818 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| glibc-langpack-en | CVE-2026-95818 | — | MEDIUM | UNKNOWN | 2.34-290.el9_9 |
-| nspr | CVE-2020-12413 | — | LOW | UNKNOWN | — |
-| nss | CVE-2020-12413 | — | LOW | UNKNOWN | — |
-| nss-softokn | CVE-2020-12413 | — | LOW | UNKNOWN | — |
-| nss-softokn-freebl | CVE-2020-12413 | — | LOW | UNKNOWN | — |
-| nss-sysinit | CVE-2020-12413 | — | LOW | UNKNOWN | — |
-| nss-util | CVE-2020-12413 | — | LOW | UNKNOWN | — |
-| libgcc | CVE-2021-46195 | — | LOW | UNKNOWN | — |
-| sqlite-libs | CVE-2024-0232 | — | LOW | UNKNOWN | — |
-| glibc | CVE-2026-100290 | — | LOW | UNKNOWN | — |
-| glibc-common | CVE-2026-100290 | — | LOW | UNKNOWN | — |
-| glibc-langpack-en | CVE-2026-100290 | — | LOW | UNKNOWN | — |
-| libgcc | CVE-2026-115456 | — | LOW | UNKNOWN | 11.5.0-17.el9_9 |
-| org.mariadb.jdbc:mariadb-java-client | CVE-2026-119280 | — | LOW | UNKNOWN | 3.3.7, 3.4.5, 3.5.11 |
-| glibc | CVE-2026-126765 | — | LOW | UNKNOWN | — |
-| glibc-common | CVE-2026-126765 | — | LOW | UNKNOWN | — |
-| glibc-langpack-en | CVE-2026-126765 | — | LOW | UNKNOWN | — |
-| glibc | CVE-2026-97399 | — | LOW | UNKNOWN | — |
-| glibc-common | CVE-2026-97399 | — | LOW | UNKNOWN | — |
-| glibc-langpack-en | CVE-2026-97399 | — | LOW | UNKNOWN | — |
 
 ## mariadb-operator (ghcr.io/shturval-tech/community-marketplace/mariadb-operator:latest)
 
@@ -3994,3 +3895,8 @@
 | glibc-langpack-en | CVE-2026-97399 | — | LOW | UNKNOWN | — |
 | glibc-minimal-langpack | CVE-2026-97399 | — | LOW | UNKNOWN | — |
 
+## Образы: сканирование не удалось
+
+| Образ | Исход | CI job |
+| --- | --- | --- |
+| keycloak | failure | [job](https://github.com/shturval-tech/community-marketplace/actions/runs/47643279938) |
