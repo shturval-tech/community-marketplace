@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-07 12:45 UTC",
+  "updated_at": "2026-12-08 14:05 UTC",
   "source": "Security Scan",
   "pages_url": "https://shturval-tech.github.io/community-marketplace/security/",
-  "workflow_url": "https://github.com/shturval-tech/community-marketplace/actions/runs/47821918331",
+  "workflow_url": "https://github.com/shturval-tech/community-marketplace/actions/runs/48075277558",
   "total_vulnerabilities": 3795,
   "gate_failures": 36,
   "fail_on": "CRITICAL",
