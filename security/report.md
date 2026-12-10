@@ -1,6 +1,6 @@
 # Сводный отчёт сканирования
 
-Дата сборки отчёта: 2026-12-09 16:04 UTC
+Дата сборки отчёта: 2026-12-10 17:49 UTC
 
 ## alpine (ghcr.io/shturval-tech/community-marketplace/alpine:latest)
 
@@ -167,6 +167,8 @@
 | aiohttp | CVE-2026-128130 | — | HIGH | UNKNOWN | 3.14.4 |
 | aiohttp | CVE-2026-128131 | — | HIGH | UNKNOWN | 3.14.4 |
 | aiohttp | CVE-2026-128132 | — | HIGH | UNKNOWN | 3.14.4 |
+| libc-bin | CVE-2026-136270 | — | HIGH | UNKNOWN | 2.41-12+deb13u6 |
+| libc6 | CVE-2026-136270 | — | HIGH | UNKNOWN | 2.41-12+deb13u6 |
 | libpq5 | CVE-2026-14661 | — | HIGH | UNKNOWN | 17.12-0+deb13u1 |
 | libsystemd0 | CVE-2026-16742 | BDU:2026-11397 | HIGH | MEDIUM | — |
 | libudev1 | CVE-2026-16742 | BDU:2026-11397 | HIGH | MEDIUM | — |
@@ -618,8 +620,6 @@
 | login.defs | TEMP-0628843-DBAD28 | — | LOW | UNKNOWN | — |
 | passwd | TEMP-0628843-DBAD28 | — | LOW | UNKNOWN | — |
 | bash | TEMP-0841856-B18BAF | — | LOW | UNKNOWN | — |
-| libc-bin | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | 2.41-12+deb13u6 |
-| libc6 | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | 2.41-12+deb13u6 |
 | libc-bin | CVE-2026-145112 | — | UNKNOWN | UNKNOWN | — |
 | libc6 | CVE-2026-145112 | — | UNKNOWN | UNKNOWN | — |
 | libsqlite3-0 | CVE-2026-145576 | — | UNKNOWN | UNKNOWN | — |
@@ -683,6 +683,18 @@
 | stdlib | CVE-2026-97030 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## csi-attacher (ghcr.io/shturval-tech/community-marketplace/csi-attacher:latest)
@@ -708,6 +720,12 @@
 | stdlib | CVE-2026-94448 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97030 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## csi-livenessprobe (ghcr.io/shturval-tech/community-marketplace/csi-livenessprobe:latest)
@@ -732,6 +750,12 @@
 | stdlib | CVE-2026-94448 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97030 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## csi-node-driver-registrar (ghcr.io/shturval-tech/community-marketplace/csi-node-driver-registrar:latest)
@@ -756,6 +780,12 @@
 | stdlib | CVE-2026-94448 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97030 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## csi-provisioner (ghcr.io/shturval-tech/community-marketplace/csi-provisioner:latest)
@@ -781,6 +811,12 @@
 | stdlib | CVE-2026-94448 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97030 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## csi-resizer (ghcr.io/shturval-tech/community-marketplace/csi-resizer:latest)
@@ -840,6 +876,12 @@
 | stdlib | CVE-2026-97030 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
 | stdlib | CVE-2026-27139 | BDU:2026-04122 | LOW | LOW | 1.25.8, 1.26.1 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## csi-snapshotter (ghcr.io/shturval-tech/community-marketplace/csi-snapshotter:latest)
 
@@ -849,6 +891,12 @@
 | --- | --- | --- | --- | --- | --- |
 | stdlib | CVE-2026-111943 | — | MEDIUM | UNKNOWN | 1.26.10, 1.27.3 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## keycloak (ghcr.io/shturval-tech/community-marketplace/keycloak:latest)
@@ -964,6 +1012,12 @@
 | github.com/go-chi/chi/v5 | CVE-2026-114437 | — | MEDIUM | UNKNOWN | 5.4.0 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
 | github.com/go-chi/chi/v5 | GHSA-3FXJ-6JH8-HVHX | — | MEDIUM | UNKNOWN | 5.3.0 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## mariadb (ghcr.io/shturval-tech/community-marketplace/mariadb:latest)
 
@@ -983,6 +1037,8 @@
 | stdlib | CVE-2025-61726 | BDU:2026-03409 | HIGH | HIGH | 1.24.12, 1.25.6 |
 | stdlib | CVE-2025-61728 | BDU:2026-03410 | HIGH | HIGH | 1.24.12, 1.25.6 |
 | stdlib | CVE-2025-61729 | BDU:2025-16242 | HIGH | HIGH | 1.24.11, 1.25.5 |
+| libc-bin | CVE-2026-136270 | — | HIGH | UNKNOWN | 2.39-0ubuntu8.13 |
+| libc6 | CVE-2026-136270 | — | HIGH | UNKNOWN | 2.39-0ubuntu8.13 |
 | stdlib | CVE-2026-25679 | BDU:2026-04127 | HIGH | HIGH | 1.25.8, 1.26.1 |
 | stdlib | CVE-2026-27145 | BDU:2026-09275 | HIGH | HIGH | 1.25.11, 1.26.4 |
 | stdlib | CVE-2026-32280 | BDU:2026-07254 | HIGH | HIGH | 1.25.9, 1.26.2 |
@@ -1025,8 +1081,8 @@
 | stdlib | CVE-2025-61724 | BDU:2025-13938 | MEDIUM | MEDIUM | 1.24.8, 1.25.2 |
 | stdlib | CVE-2025-61727 | BDU:2026-00268 | MEDIUM | MEDIUM | 1.24.11, 1.25.5 |
 | stdlib | CVE-2025-61730 | BDU:2026-03603 | MEDIUM | MEDIUM | 1.24.12, 1.25.6 |
-| libc-bin | CVE-2026-100290 | — | MEDIUM | UNKNOWN | — |
-| libc6 | CVE-2026-100290 | — | MEDIUM | UNKNOWN | — |
+| libc-bin | CVE-2026-100290 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
+| libc6 | CVE-2026-100290 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
 | gcc-14-base | CVE-2026-102010 | — | MEDIUM | UNKNOWN | — |
 | libgcc-s1 | CVE-2026-102010 | — | MEDIUM | UNKNOWN | — |
 | libstdc++6 | CVE-2026-102010 | — | MEDIUM | UNKNOWN | — |
@@ -1053,8 +1109,8 @@
 | gcc-14-base | CVE-2026-115456 | — | MEDIUM | UNKNOWN | — |
 | libgcc-s1 | CVE-2026-115456 | — | MEDIUM | UNKNOWN | — |
 | libstdc++6 | CVE-2026-115456 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-115819 | — | MEDIUM | UNKNOWN | — |
-| libc6 | CVE-2026-115819 | — | MEDIUM | UNKNOWN | — |
+| libc-bin | CVE-2026-115819 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
+| libc6 | CVE-2026-115819 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
 | libsqlite3-0 | CVE-2026-119371 | — | MEDIUM | UNKNOWN | 3.45.1-1ubuntu2.12 |
 | libsqlite3-0 | CVE-2026-119372 | — | MEDIUM | UNKNOWN | 3.45.1-1ubuntu2.12 |
 | libsqlite3-0 | CVE-2026-119373 | — | MEDIUM | UNKNOWN | 3.45.1-1ubuntu2.12 |
@@ -1065,32 +1121,34 @@
 | libsqlite3-0 | CVE-2026-119378 | — | MEDIUM | UNKNOWN | 3.45.1-1ubuntu2.12 |
 | libsqlite3-0 | CVE-2026-119379 | — | MEDIUM | UNKNOWN | 3.45.1-1ubuntu2.12 |
 | libsqlite3-0 | CVE-2026-119591 | — | MEDIUM | UNKNOWN | 3.45.1-1ubuntu2.12 |
+| libssl3t64 | CVE-2026-120666 | — | MEDIUM | UNKNOWN | — |
+| openssl | CVE-2026-120666 | — | MEDIUM | UNKNOWN | — |
 | libssl3t64 | CVE-2026-121481 | — | MEDIUM | UNKNOWN | — |
 | openssl | CVE-2026-121481 | — | MEDIUM | UNKNOWN | — |
 | libssl3t64 | CVE-2026-121482 | — | MEDIUM | UNKNOWN | 3.0.13-0ubuntu3.18 |
 | openssl | CVE-2026-121482 | — | MEDIUM | UNKNOWN | 3.0.13-0ubuntu3.18 |
 | libc-bin | CVE-2026-121757 | — | MEDIUM | UNKNOWN | — |
 | libc6 | CVE-2026-121757 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-121758 | — | MEDIUM | UNKNOWN | — |
-| libc6 | CVE-2026-121758 | — | MEDIUM | UNKNOWN | — |
+| libc-bin | CVE-2026-121758 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
+| libc6 | CVE-2026-121758 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
 | libsystemd0 | CVE-2026-121876 | — | MEDIUM | UNKNOWN | — |
 | libudev1 | CVE-2026-121876 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-124024 | — | MEDIUM | UNKNOWN | — |
-| libc6 | CVE-2026-124024 | — | MEDIUM | UNKNOWN | — |
+| libc-bin | CVE-2026-124024 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
+| libc6 | CVE-2026-124024 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
 | libzstd1 | CVE-2026-124851 | — | MEDIUM | UNKNOWN | 1.5.5+dfsg2-2ubuntu0.1 |
 | zstd | CVE-2026-124851 | — | MEDIUM | UNKNOWN | 1.5.5+dfsg2-2ubuntu0.1 |
 | gcc-14-base | CVE-2026-125709 | — | MEDIUM | UNKNOWN | — |
 | libgcc-s1 | CVE-2026-125709 | — | MEDIUM | UNKNOWN | — |
 | libstdc++6 | CVE-2026-125709 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-126765 | — | MEDIUM | UNKNOWN | — |
-| libc6 | CVE-2026-126765 | — | MEDIUM | UNKNOWN | — |
+| libc-bin | CVE-2026-126765 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
+| libc6 | CVE-2026-126765 | — | MEDIUM | UNKNOWN | 2.39-0ubuntu8.13 |
 | libgnutls30t64 | CVE-2026-127039 | — | MEDIUM | UNKNOWN | — |
 | libgnutls30t64 | CVE-2026-127040 | — | MEDIUM | UNKNOWN | — |
 | tar | CVE-2026-18477 | BDU:2026-18068 | MEDIUM | MEDIUM | — |
 | tar | CVE-2026-18508 | — | MEDIUM | UNKNOWN | — |
-| libpopt0 | CVE-2026-18739 | — | MEDIUM | UNKNOWN | — |
-| libpopt0 | CVE-2026-18743 | — | MEDIUM | UNKNOWN | — |
-| libpopt0 | CVE-2026-18839 | — | MEDIUM | UNKNOWN | — |
+| libpopt0 | CVE-2026-18739 | — | MEDIUM | UNKNOWN | 1.19+dfsg-1ubuntu0.1 |
+| libpopt0 | CVE-2026-18743 | — | MEDIUM | UNKNOWN | 1.19+dfsg-1ubuntu0.1 |
+| libpopt0 | CVE-2026-18839 | — | MEDIUM | UNKNOWN | 1.19+dfsg-1ubuntu0.1 |
 | stdlib | CVE-2026-27142 | BDU:2026-04129 | MEDIUM | MEDIUM | 1.25.8, 1.26.1 |
 | stdlib | CVE-2026-32282 | BDU:2026-07252 | MEDIUM | MEDIUM | 1.25.9, 1.26.2 |
 | stdlib | CVE-2026-32288 | BDU:2026-07247 | MEDIUM | MEDIUM | 1.25.9, 1.26.2 |
@@ -1129,6 +1187,11 @@
 | stdlib | CVE-2026-27139 | BDU:2026-04122 | LOW | LOW | 1.25.8, 1.26.1 |
 | libsystemd0 | CVE-2026-40228 | — | LOW | UNKNOWN | — |
 | libudev1 | CVE-2026-40228 | — | LOW | UNKNOWN | — |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## minio-console (ghcr.io/shturval-tech/community-marketplace/minio-console:latest)
 
@@ -1427,6 +1490,11 @@
 | glibc | CVE-2026-97399 | — | LOW | UNKNOWN | — |
 | glibc-common | CVE-2026-97399 | — | LOW | UNKNOWN | — |
 | glibc-minimal-langpack | CVE-2026-97399 | — | LOW | UNKNOWN | — |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## minio-operator (ghcr.io/shturval-tech/community-marketplace/minio-operator:latest)
 
@@ -1464,6 +1532,12 @@
 | zlib | CVE-2026-4738 | — | MEDIUM | UNKNOWN | 1.4-r0 |
 | github.com/docker/distribution | CVE-2026-85747 | — | MEDIUM | UNKNOWN | — |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## minio (ghcr.io/shturval-tech/community-marketplace/minio:latest)
 
@@ -1491,6 +1565,7 @@
 | github.com/prometheus/prometheus | CVE-2026-42151 | — | HIGH | UNKNOWN | 0.311.3 |
 | github.com/prometheus/prometheus | CVE-2026-42154 | — | HIGH | UNKNOWN | 0.311.3, 0.305.2 |
 | github.com/apache/thrift | CVE-2026-43871 | — | HIGH | UNKNOWN | 0.24.0 |
+| github.com/apache/thrift | CVE-2026-48586 | — | HIGH | UNKNOWN | 0.24.0 |
 | github.com/klauspost/compress | CVE-2026-63209 | — | HIGH | UNKNOWN | 1.18.7 |
 | google.golang.org/grpc | CVE-2026-84304 | BDU:2026-14130 | HIGH | HIGH | 1.83.1 |
 | google.golang.org/grpc | CVE-2026-84445 | — | HIGH | UNKNOWN | 1.82.2, 1.83.2, 1.84.0-dev.0.20260825144003-d5a41119e0e3, 1.85.0-dev.0.20260825072537-93e31b48545e |
@@ -1511,6 +1586,12 @@
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
 | filippo.io/edwards25519 | CVE-2026-26958 | BDU:2026-05703 | LOW | LOW | 1.1.1 |
 | go.opentelemetry.io/otel/sdk | CVE-2026-81870 | — | LOW | UNKNOWN | 1.45.0 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## n8n-runners (ghcr.io/shturval-tech/community-marketplace/n8n-runners:latest)
 
@@ -1577,6 +1658,12 @@
 | libcrypto3 | CVE-2026-88823 | — | LOW | UNKNOWN | 3.5.9-r1 |
 | libssl3 | CVE-2026-88823 | — | LOW | UNKNOWN | 3.5.9-r1 |
 | setuptools | GHSA-XMJ3-9GF7-H52W | — | LOW | UNKNOWN | 84.1.0 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## n8n (ghcr.io/shturval-tech/community-marketplace/n8n:latest)
 
@@ -1584,6 +1671,8 @@
 
 | Пакет | CVE | BDU | Trivy | ФСТЭК | Fixed |
 | --- | --- | --- | --- | --- | --- |
+| mongodb | CVE-2026-126837 | — | CRITICAL | UNKNOWN | 7.8.0 |
+| mongodb | CVE-2026-126837 | — | CRITICAL | UNKNOWN | 7.8.0 |
 | cross-spawn | CVE-2026-137199 | — | CRITICAL | UNKNOWN | 7.1.0, 6.0.7 |
 | libcrypto3 | CVE-2026-107494 | — | HIGH | UNKNOWN | 3.5.10-r0 |
 | libssl3 | CVE-2026-107494 | — | HIGH | UNKNOWN | 3.5.10-r0 |
@@ -1600,6 +1689,8 @@
 | @intlify/core-base | CVE-2026-118257 | — | HIGH | UNKNOWN | 11.4.14, 12.0.0-alpha.5 |
 | @intlify/shared | CVE-2026-118257 | — | HIGH | UNKNOWN | 11.4.14, 12.0.0-alpha.5 |
 | vue-i18n | CVE-2026-118257 | — | HIGH | UNKNOWN | 11.4.14, 12.0.0-alpha.5 |
+| mongodb | CVE-2026-119179 | — | HIGH | UNKNOWN | 6.22.0, 7.8.0 |
+| mongodb | CVE-2026-119179 | — | HIGH | UNKNOWN | 6.22.0, 7.8.0 |
 | libxml2 | CVE-2026-11979 | — | HIGH | UNKNOWN | 2.13.9-r5 |
 | libcrypto3 | CVE-2026-124709 | — | HIGH | UNKNOWN | 3.5.9-r2 |
 | libssl3 | CVE-2026-124709 | — | HIGH | UNKNOWN | 3.5.9-r2 |
@@ -1781,9 +1872,21 @@
 | twig/twig | CVE-2026-133764 | — | UNKNOWN | UNKNOWN | 2.0.0, 3.0.0, 3.31.1 |
 | twig/twig | CVE-2026-133765 | — | UNKNOWN | UNKNOWN | 3.31.1 |
 | twig/twig | CVE-2026-133766 | — | UNKNOWN | UNKNOWN | 3.31.1 |
-| twig/twig | CVE-2026-133767 | — | UNKNOWN | UNKNOWN | 2.0.0, 3.0.0, 3.31.1 |
-| twig/twig | CVE-2026-133768 | — | UNKNOWN | UNKNOWN | 3.0.0, 3.31.1, 2.0.0 |
-| twig/twig | CVE-2026-133770 | — | UNKNOWN | UNKNOWN | 3.31.1, 2.0.0, 3.0.0 |
+| twig/twig | CVE-2026-133767 | — | UNKNOWN | UNKNOWN | 3.31.1, 2.0.0, 3.0.0 |
+| twig/twig | CVE-2026-133768 | — | UNKNOWN | UNKNOWN | 2.0.0, 3.0.0, 3.31.1 |
+| twig/twig | CVE-2026-133770 | — | UNKNOWN | UNKNOWN | 2.0.0, 3.0.0, 3.31.1 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## postgres (ghcr.io/shturval-tech/community-marketplace/postgres:latest)
 
@@ -1944,6 +2047,11 @@
 | libssl1.1 | CVE-2026-124709 | — | HIGH | UNKNOWN | — |
 | openssl | CVE-2026-124709 | — | HIGH | UNKNOWN | — |
 | libzstd1 | CVE-2026-124851 | — | HIGH | UNKNOWN | — |
+| libc-bin | CVE-2026-136270 | — | HIGH | UNKNOWN | — |
+| libc-l10n | CVE-2026-136270 | — | HIGH | UNKNOWN | — |
+| libc6 | CVE-2026-136270 | — | HIGH | UNKNOWN | — |
+| locales | CVE-2026-136270 | — | HIGH | UNKNOWN | — |
+| locales-all | CVE-2026-136270 | — | HIGH | UNKNOWN | — |
 | libexpat1 | CVE-2026-137992 | — | HIGH | UNKNOWN | — |
 | libtirpc-common | CVE-2026-141999 | — | HIGH | UNKNOWN | — |
 | libtirpc3 | CVE-2026-141999 | — | HIGH | UNKNOWN | — |
@@ -2682,11 +2790,6 @@
 | login | TEMP-0628843-DBAD28 | — | LOW | UNKNOWN | — |
 | passwd | TEMP-0628843-DBAD28 | — | LOW | UNKNOWN | — |
 | bash | TEMP-0841856-B18BAF | — | LOW | UNKNOWN | — |
-| libc-bin | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | — |
-| libc-l10n | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | — |
-| libc6 | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | — |
-| locales | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | — |
-| locales-all | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | — |
 | libexpat1 | CVE-2026-137951 | — | UNKNOWN | UNKNOWN | — |
 | libc-bin | CVE-2026-145112 | — | UNKNOWN | UNKNOWN | — |
 | libc-l10n | CVE-2026-145112 | — | UNKNOWN | UNKNOWN | — |
@@ -2727,6 +2830,12 @@
 | --- | --- | --- | --- | --- | --- |
 | stdlib | CVE-2026-111943 | — | MEDIUM | UNKNOWN | 1.26.10, 1.27.3 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## proxmox-csi-node (ghcr.io/shturval-tech/community-marketplace/proxmox-csi-node:latest)
@@ -2740,6 +2849,7 @@
 | libssl3t64 | CVE-2026-107494 | — | HIGH | UNKNOWN | 3.5.10-1~deb13u1 |
 | libssl3t64 | CVE-2026-124709 | — | HIGH | UNKNOWN | 3.5.10-1~deb13u1 |
 | libzstd1 | CVE-2026-124851 | — | HIGH | UNKNOWN | 1.5.7+dfsg-1+deb13u1 |
+| libc6 | CVE-2026-136270 | — | HIGH | UNKNOWN | 2.41-12+deb13u6 |
 | libc6 | CVE-2026-5435 | BDU:2026-10479 | MEDIUM | HIGH | 2.41-12+deb13u5 |
 | libc6 | CVE-2026-84243 | — | HIGH | UNKNOWN | 2.41-12+deb13u6 |
 | zlib1g | CVE-2026-85091 | — | HIGH | UNKNOWN | 1:1.3.dfsg+really1.3.1-1+deb13u1 |
@@ -2783,10 +2893,15 @@
 | libssl3t64 | CVE-2026-88822 | — | LOW | UNKNOWN | 3.5.10-1~deb13u1 |
 | libssl3t64 | CVE-2026-88823 | — | LOW | UNKNOWN | 3.5.10-1~deb13u1 |
 | libc6 | CVE-2026-97399 | — | LOW | UNKNOWN | 2.41-12+deb13u5 |
-| libc6 | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | 2.41-12+deb13u6 |
 | libc6 | CVE-2026-145112 | — | UNKNOWN | UNKNOWN | — |
 | libc6 | CVE-2026-146837 | — | UNKNOWN | UNKNOWN | — |
 | libc6 | CVE-2026-146838 | — | UNKNOWN | UNKNOWN | — |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## rabbitmq-operator (ghcr.io/shturval-tech/community-marketplace/rabbitmq-operator:latest)
@@ -2838,6 +2953,12 @@
 | stdlib | CVE-2026-94448 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97030 | — | MEDIUM | UNKNOWN | 1.26.9, 1.27.2 |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## rabbitmq-server (ghcr.io/shturval-tech/community-marketplace/rabbitmq-server:latest)
 
@@ -2846,6 +2967,12 @@
 | Пакет | CVE | BDU | Trivy | ФСТЭК | Fixed |
 | --- | --- | --- | --- | --- | --- |
 | stdlib | CVE-2026-97054 | — | MEDIUM | UNKNOWN | 1.26.11, 1.27.4 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## redis-operator (ghcr.io/shturval-tech/community-marketplace/redis-operator:latest)
 
@@ -2877,6 +3004,12 @@
 | go.opentelemetry.io/otel/exporters/otlp/otlptrace | CVE-2026-81870 | — | LOW | UNKNOWN | 1.45.0 |
 | go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc | CVE-2026-81870 | — | LOW | UNKNOWN | 1.45.0 |
 | go.opentelemetry.io/otel/sdk | CVE-2026-81870 | — | LOW | UNKNOWN | 1.45.0 |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 | ca-certificates | DSA-6572-1 | — | UNKNOWN | UNKNOWN | 20250419+deb13u1 |
 
 ## redis (ghcr.io/shturval-tech/community-marketplace/redis:latest)
@@ -2912,17 +3045,19 @@
 | apt | CVE-2026-109518 | — | HIGH | UNKNOWN | 2.6.2 |
 | libapt-pkg6.0 | CVE-2026-109518 | — | HIGH | UNKNOWN | 2.6.2 |
 | libzstd1 | CVE-2026-124851 | — | HIGH | UNKNOWN | 1.5.4+dfsg2-5+deb12u1 |
+| libc-bin | CVE-2026-136270 | — | HIGH | UNKNOWN | 2.36-9+deb12u15 |
+| libc6 | CVE-2026-136270 | — | HIGH | UNKNOWN | 2.36-9+deb12u15 |
 | libsystemd0 | CVE-2026-16742 | BDU:2026-11397 | HIGH | MEDIUM | — |
 | libudev1 | CVE-2026-16742 | BDU:2026-11397 | HIGH | MEDIUM | — |
 | gzip | CVE-2026-41992 | — | HIGH | UNKNOWN | — |
-| bsdutils | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | — |
-| libblkid1 | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | — |
-| libmount1 | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | — |
-| libsmartcols1 | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | — |
-| libuuid1 | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | — |
-| mount | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | — |
-| util-linux | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | — |
-| util-linux-extra | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | — |
+| bsdutils | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | 2.38.1-5+deb12u4 |
+| libblkid1 | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | 2.38.1-5+deb12u4 |
+| libmount1 | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | 2.38.1-5+deb12u4 |
+| libsmartcols1 | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | 2.38.1-5+deb12u4 |
+| libuuid1 | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | 2.38.1-5+deb12u4 |
+| mount | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | 2.38.1-5+deb12u4 |
+| util-linux | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | 2.38.1-5+deb12u4 |
+| util-linux-extra | CVE-2026-53613 | BDU:2026-12870 | HIGH | HIGH | 2.38.1-5+deb12u4 |
 | libc-bin | CVE-2026-5435 | BDU:2026-10479 | MEDIUM | HIGH | — |
 | libc6 | CVE-2026-5435 | BDU:2026-10479 | MEDIUM | HIGH | — |
 | libacl1 | CVE-2026-54369 | — | HIGH | UNKNOWN | — |
@@ -2968,12 +3103,12 @@
 | gcc-12-base | CVE-2026-114691 | — | MEDIUM | UNKNOWN | — |
 | libgcc-s1 | CVE-2026-114691 | — | MEDIUM | UNKNOWN | — |
 | libstdc++6 | CVE-2026-114691 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-115819 | — | MEDIUM | UNKNOWN | — |
-| libc6 | CVE-2026-115819 | — | MEDIUM | UNKNOWN | — |
+| libc-bin | CVE-2026-115819 | — | MEDIUM | UNKNOWN | 2.36-9+deb12u15 |
+| libc6 | CVE-2026-115819 | — | MEDIUM | UNKNOWN | 2.36-9+deb12u15 |
 | libc-bin | CVE-2026-121757 | — | MEDIUM | UNKNOWN | — |
 | libc6 | CVE-2026-121757 | — | MEDIUM | UNKNOWN | — |
-| libc-bin | CVE-2026-121758 | — | MEDIUM | UNKNOWN | — |
-| libc6 | CVE-2026-121758 | — | MEDIUM | UNKNOWN | — |
+| libc-bin | CVE-2026-121758 | — | MEDIUM | UNKNOWN | 2.36-9+deb12u15 |
+| libc6 | CVE-2026-121758 | — | MEDIUM | UNKNOWN | 2.36-9+deb12u15 |
 | libc-bin | CVE-2026-124024 | — | MEDIUM | UNKNOWN | — |
 | libc6 | CVE-2026-124024 | — | MEDIUM | UNKNOWN | — |
 | gcc-12-base | CVE-2026-125709 | — | MEDIUM | UNKNOWN | — |
@@ -2982,14 +3117,14 @@
 | libgnutls30 | CVE-2026-127039 | — | MEDIUM | UNKNOWN | — |
 | libgnutls30 | CVE-2026-127040 | — | MEDIUM | UNKNOWN | — |
 | libgnutls30 | CVE-2026-127231 | — | MEDIUM | UNKNOWN | — |
-| bsdutils | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | — |
-| libblkid1 | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | — |
-| libmount1 | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | — |
-| libsmartcols1 | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | — |
-| libuuid1 | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | — |
-| mount | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | — |
-| util-linux | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | — |
-| util-linux-extra | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | — |
+| bsdutils | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| libblkid1 | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| libmount1 | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| libsmartcols1 | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| libuuid1 | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| mount | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| util-linux | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| util-linux-extra | CVE-2026-13595 | BDU:2026-12829 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
 | libp11-kit0 | CVE-2026-13757 | — | MEDIUM | UNKNOWN | — |
 | libsystemd0 | CVE-2026-15059 | — | MEDIUM | UNKNOWN | — |
 | libudev1 | CVE-2026-15059 | — | MEDIUM | UNKNOWN | — |
@@ -3004,14 +3139,14 @@
 | libc-bin | CVE-2026-19542 | — | MEDIUM | UNKNOWN | — |
 | libc6 | CVE-2026-19542 | — | MEDIUM | UNKNOWN | — |
 | zlib1g | CVE-2026-27171 | BDU:2026-06619 | MEDIUM | MEDIUM | 1:1.2.13.dfsg-1+deb12u1 |
-| bsdutils | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | — |
-| libblkid1 | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | — |
-| libmount1 | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | — |
-| libsmartcols1 | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | — |
-| libuuid1 | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | — |
-| mount | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | — |
-| util-linux | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | — |
-| util-linux-extra | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | — |
+| bsdutils | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| libblkid1 | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| libmount1 | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| libsmartcols1 | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| libuuid1 | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| mount | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| util-linux | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
+| util-linux-extra | CVE-2026-27456 | BDU:2026-11387 | MEDIUM | MEDIUM | 2.38.1-5+deb12u4 |
 | bsdutils | CVE-2026-3184 | — | MEDIUM | UNKNOWN | — |
 | libblkid1 | CVE-2026-3184 | — | MEDIUM | UNKNOWN | — |
 | libmount1 | CVE-2026-3184 | — | MEDIUM | UNKNOWN | — |
@@ -3107,21 +3242,21 @@
 | libstdc++6 | CVE-2026-115456 | — | LOW | UNKNOWN | — |
 | libssl3 | CVE-2026-120666 | — | LOW | UNKNOWN | — |
 | libssl3 | CVE-2026-121481 | — | LOW | UNKNOWN | — |
-| libc-bin | CVE-2026-126765 | — | LOW | UNKNOWN | — |
-| libc6 | CVE-2026-126765 | — | LOW | UNKNOWN | — |
+| libc-bin | CVE-2026-126765 | — | LOW | UNKNOWN | 2.36-9+deb12u15 |
+| libc6 | CVE-2026-126765 | — | LOW | UNKNOWN | 2.36-9+deb12u15 |
 | libpam-modules | CVE-2026-137898 | — | LOW | UNKNOWN | — |
 | libpam-modules-bin | CVE-2026-137898 | — | LOW | UNKNOWN | — |
 | libpam-runtime | CVE-2026-137898 | — | LOW | UNKNOWN | — |
 | libpam0g | CVE-2026-137898 | — | LOW | UNKNOWN | — |
 | libssl3 | CVE-2026-35189 | — | LOW | UNKNOWN | 3.0.22-1~deb12u2 |
-| bsdutils | CVE-2026-53615 | — | LOW | UNKNOWN | — |
-| libblkid1 | CVE-2026-53615 | — | LOW | UNKNOWN | — |
-| libmount1 | CVE-2026-53615 | — | LOW | UNKNOWN | — |
-| libsmartcols1 | CVE-2026-53615 | — | LOW | UNKNOWN | — |
-| libuuid1 | CVE-2026-53615 | — | LOW | UNKNOWN | — |
-| mount | CVE-2026-53615 | — | LOW | UNKNOWN | — |
-| util-linux | CVE-2026-53615 | — | LOW | UNKNOWN | — |
-| util-linux-extra | CVE-2026-53615 | — | LOW | UNKNOWN | — |
+| bsdutils | CVE-2026-53615 | — | LOW | UNKNOWN | 2.38.1-5+deb12u4 |
+| libblkid1 | CVE-2026-53615 | — | LOW | UNKNOWN | 2.38.1-5+deb12u4 |
+| libmount1 | CVE-2026-53615 | — | LOW | UNKNOWN | 2.38.1-5+deb12u4 |
+| libsmartcols1 | CVE-2026-53615 | — | LOW | UNKNOWN | 2.38.1-5+deb12u4 |
+| libuuid1 | CVE-2026-53615 | — | LOW | UNKNOWN | 2.38.1-5+deb12u4 |
+| mount | CVE-2026-53615 | — | LOW | UNKNOWN | 2.38.1-5+deb12u4 |
+| util-linux | CVE-2026-53615 | — | LOW | UNKNOWN | 2.38.1-5+deb12u4 |
+| util-linux-extra | CVE-2026-53615 | — | LOW | UNKNOWN | 2.38.1-5+deb12u4 |
 | diffutils | CVE-2026-53910 | — | LOW | UNKNOWN | — |
 | coreutils | CVE-2026-56391 | — | LOW | UNKNOWN | — |
 | coreutils | CVE-2026-56392 | — | LOW | UNKNOWN | — |
@@ -3137,8 +3272,6 @@
 | login | TEMP-0628843-DBAD28 | — | LOW | UNKNOWN | — |
 | passwd | TEMP-0628843-DBAD28 | — | LOW | UNKNOWN | — |
 | bash | TEMP-0841856-B18BAF | — | LOW | UNKNOWN | — |
-| libc-bin | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | — |
-| libc6 | CVE-2026-136270 | — | UNKNOWN | UNKNOWN | — |
 | libc-bin | CVE-2026-145112 | — | UNKNOWN | UNKNOWN | — |
 | libc6 | CVE-2026-145112 | — | UNKNOWN | UNKNOWN | — |
 | libc-bin | CVE-2026-146837 | — | UNKNOWN | UNKNOWN | — |
@@ -3785,6 +3918,12 @@
 | glibc-common | CVE-2026-97399 | — | LOW | UNKNOWN | — |
 | glibc-langpack-en | CVE-2026-97399 | — | LOW | UNKNOWN | — |
 | glibc-minimal-langpack | CVE-2026-97399 | — | LOW | UNKNOWN | — |
+| stdlib | CVE-2026-97044 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97047 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97048 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97049 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
+| stdlib | CVE-2026-97050 | — | UNKNOWN | UNKNOWN | 1.27.5 |
+| stdlib | CVE-2026-97053 | — | UNKNOWN | UNKNOWN | 1.26.12, 1.27.5 |
 
 ## strimzi-operator (ghcr.io/shturval-tech/community-marketplace/strimzi-operator:latest)
 
