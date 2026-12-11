@@ -1,0 +1,12 @@
+{{- $registry := required "global.imageRegistry is required" .Values.global.imageRegistry | trimSuffix "/" }}
+{{- $sourceImage := printf "quay.io/kubevirt/virt-operator:%s" .Chart.AppVersion }}
+{{- $image := printf "%s/virt-operator:%s" $registry .Chart.AppVersion }}
+{{- $manifest := .Files.Get "files/operator.yaml" | replace "\r\n" "\n" }}
+{{- $manifest = replace $sourceImage $image $manifest }}
+{{- $manifest = replace "namespace: kubevirt\n" (printf "namespace: %s\n" .Release.Namespace) $manifest }}
+{{- with .Values.imagePullSecrets }}
+{{- $serviceAccount := "      serviceAccountName: kubevirt-operator\n" }}
+{{- $pullSecrets := printf "%s      imagePullSecrets:%s\n" $serviceAccount (toYaml . | nindent 8) }}
+{{- $manifest = replace $serviceAccount $pullSecrets $manifest }}
+{{- end }}
+{{- $manifest }}

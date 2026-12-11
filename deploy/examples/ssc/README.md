@@ -17,6 +17,7 @@
    - `rabbitmq-operator.yaml`
    - `strimzi-operator.yaml`
    - `minio-operator.yaml`
+   - `kubevirt-operator.yaml` — [подготовьте namespace kubevirt](../../../charts/kubevirt-operator/README.md)
 
 2. **Экземпляры** (после соответствующего оператора):
    - `cnpg-cluster.yaml` → нужен SSC `cnpg-operator`
@@ -25,6 +26,7 @@
    - `rabbitmq.yaml` → `rabbitmq-operator`
    - `kafka.yaml` → `strimzi-operator`
    - `minio-tenant.yaml` → `minio-operator`
+   - `kubevirt.yaml` → `kubevirt-operator`
 
 3. **Самостоятельные чарты** (оператор не требуется):
    - `keycloak.yaml`, `authentik.yaml`, `n8n.yaml`, `proxmox-csi.yaml`, `nextcloud-aio.yaml`

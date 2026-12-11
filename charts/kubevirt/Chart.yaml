@@ -1,0 +1,13 @@
+apiVersion: v2
+name: kubevirt
+description: Среда для запуска виртуальных машин KubeVirt в Kubernetes
+type: application
+version: 0.1.0
+appVersion: "v1.10.0"
+annotations:
+  shturval.tech/category: infra
+  shturval.tech/description: Развёртывает KubeVirt через оператор и предоставляет API виртуальных машин.
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Upstream
+      url: https://github.com/kubevirt/kubevirt
