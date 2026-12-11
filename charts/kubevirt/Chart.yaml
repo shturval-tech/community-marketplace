@@ -7,6 +7,8 @@ appVersion: "v1.10.0"
 maintainers:
   - name: shturval-tech
     url: https://github.com/shturval-tech
+  - name: ErmilovAlexander
+    url: https://github.com/ErmilovAlexander
 annotations:
   shturval.tech/category: infra
   shturval.tech/description: Развёртывает KubeVirt через оператор и предоставляет API виртуальных машин.
