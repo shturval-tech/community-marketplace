@@ -2,8 +2,11 @@ apiVersion: v2
 name: kubevirt
 description: Среда для запуска виртуальных машин KubeVirt в Kubernetes
 type: application
-version: 0.1.0
+version: 0.1.1
 appVersion: "v1.10.0"
+maintainers:
+  - name: shturval-tech
+    url: https://github.com/shturval-tech
 annotations:
   shturval.tech/category: infra
   shturval.tech/description: Развёртывает KubeVirt через оператор и предоставляет API виртуальных машин.
