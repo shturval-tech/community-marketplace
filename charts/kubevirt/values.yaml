@@ -1,0 +1,18 @@
+global:
+  imageRegistry: ghcr.io/shturval-tech/community-marketplace
+  storageClass: ""
+  ingress:
+    className: ""
+
+# Поля KubeVirtSpec. Реестр и тег задаются через global.imageRegistry и appVersion.
+spec:
+  certificateRotateStrategy: {}
+  configuration:
+    developerConfiguration:
+      featureGates: []
+      useEmulation: false
+    imagePullPolicy: IfNotPresent
+  customizeComponents: {}
+  imagePullPolicy: IfNotPresent
+  imagePullSecrets: []
+  workloadUpdateStrategy: {}

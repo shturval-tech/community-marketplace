@@ -1,0 +1,19 @@
+apiVersion: v2
+name: kubevirt-operator
+description: Оператор KubeVirt для запуска виртуальных машин в Kubernetes
+type: application
+version: 0.1.1
+appVersion: "v1.10.0"
+maintainers:
+  - name: shturval-tech
+    url: https://github.com/shturval-tech
+  - name: ErmilovAlexander
+    url: https://github.com/ErmilovAlexander
+annotations:
+  shturval.tech/category: infra
+  shturval.tech/serviceclass: kubevirt-operator
+  shturval.tech/description: Устанавливает API KubeVirt и управляет жизненным циклом компонентов виртуализации.
+  artifacthub.io/license: Apache-2.0
+  artifacthub.io/links: |
+    - name: Upstream
+      url: https://github.com/kubevirt/kubevirt

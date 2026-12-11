@@ -4,6 +4,8 @@ on:
   pull_request:
     paths:
       - 'charts/**'
+      - 'deploy/examples/kubevirt/**'
+      - 'deploy/examples/ssc/kubevirt*.yaml'
       - 'ct.yaml'
       - 'scripts/scan/**'
       - 'tests/scan/**'
@@ -148,3 +150,46 @@ jobs:
           ct install --charts "charts/${{ matrix.chart }}" \
             --helm-extra-set-args "--values charts/${{ matrix.chart }}/ci/test-values.yaml" \
             --target-branch "${{ github.event.repository.default_branch }}"
+
+  install-kubevirt:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    needs: lint
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Helm
+        uses: azure/setup-helm@v4
+        with:
+          version: v3.17.2
+
+      - name: Create kind cluster for KubeVirt
+        uses: helm/kind-action@v1.12.0
+        with:
+          version: v0.31.0
+          node_image: kindest/node:v1.35.0@sha256:452d707d4862f52530247495d180205e029056831160e22870e37e3f6c1ac31f
+
+      # The release images are available before the marketplace mirrors are published.
+      - name: Install KubeVirt and launch a VM
+        env:
+          KUBEVIRT_REGISTRY: quay.io/kubevirt
+        run: |
+          kubectl create namespace kubevirt
+          kubectl label namespace kubevirt kubevirt.io='' pod-security.kubernetes.io/enforce=privileged
+          helm upgrade --install kubevirt-operator charts/kubevirt-operator \
+            --namespace kubevirt --wait --timeout 5m \
+            -f charts/kubevirt-operator/ci/test-values.yaml \
+            --set-string "global.imageRegistry=${KUBEVIRT_REGISTRY}"
+          helm upgrade --install kubevirt charts/kubevirt \
+            --namespace kubevirt -f charts/kubevirt/ci/test-values.yaml \
+            --set-string "global.imageRegistry=${KUBEVIRT_REGISTRY}"
+          kubectl -n kubevirt wait kubevirt/kubevirt --for=condition=Available --timeout=8m
+          kubectl -n kubevirt apply -f - < <(
+            sed "s|ghcr.io/shturval-tech/community-marketplace|${KUBEVIRT_REGISTRY}|" deploy/examples/kubevirt/vm.yaml
+          )
+          kubectl -n kubevirt wait vm/kubevirt-smoke --for=condition=Ready --timeout=5m
+
+      - name: Inspect KubeVirt state on failure
+        if: failure()
+        run: kubectl -n kubevirt get pods,vm,vmi -o wide

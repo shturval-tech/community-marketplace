@@ -126,6 +126,8 @@ Argo CD: `kubectl apply -f deploy/argocd/application.yaml`. Порядок ус�
 
 | Чарт | Назначение | Зависимость SSC |
 |------|------------|-----------------|
+| [kubevirt-operator](charts/kubevirt-operator/README.md) | Оператор KubeVirt | — |
+| [kubevirt](charts/kubevirt/README.md) | Запуск виртуальных машин в Kubernetes | `kubevirt-operator` |
 | [proxmox-csi](charts/proxmox-csi/README.md) | CSI для Proxmox VE | — |
 | [nextcloud-aio](charts/nextcloud-aio/README.md) | Nextcloud AIO | — |
 

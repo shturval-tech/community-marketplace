@@ -1,0 +1,12 @@
+apiVersion: ops.shturval.tech/v1beta2
+kind: ShturvalServiceConfig
+metadata:
+  name: kubevirt-operator
+  labels:
+    app.kubernetes.io/part-of: shturval-community-marketplace
+spec:
+  mode: auto
+  chart: kubevirt-operator
+  version: "0.1.1"
+  namespace: kubevirt
+  reponame: community
