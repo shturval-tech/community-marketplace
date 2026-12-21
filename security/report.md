@@ -1,6 +1,6 @@
 # Сводный отчёт сканирования
 
-Дата сборки отчёта: 2026-12-20 09:09 UTC
+Дата сборки отчёта: 2026-12-21 10:12 UTC
 
 ## alpine-container-disk-demo (ghcr.io/shturval-tech/community-marketplace/alpine-container-disk-demo:latest)
 
