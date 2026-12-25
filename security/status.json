@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24 10:34 UTC",
-  "source": "Mirror Images",
+  "updated_at": "2026-12-25 10:03 UTC",
+  "source": "Security Scan",
   "pages_url": "https://shturval-tech.github.io/community-marketplace/security/",
-  "workflow_url": "https://github.com/shturval-tech/community-marketplace/actions/runs/51560939173",
-  "total_vulnerabilities": 4287,
-  "gate_failures": 9,
+  "workflow_url": "https://github.com/shturval-tech/community-marketplace/actions/runs/51765828194",
+  "total_vulnerabilities": 4031,
+  "gate_failures": 43,
   "fail_on": "CRITICAL",
   "fixed_only": true,
   "has_blocking_vulnerabilities": true,
-  "scan_job_failures": 1
+  "scan_job_failures": 3
 }
