@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
   "label": "сканирование",
-  "message": "частично (3 без отч.)",
-  "color": "yellow"
+  "message": "есть (10 крит.)",
+  "color": "red"
 }
